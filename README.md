@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/fengtianliya/makefun-ramen-20261226/rank.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-eight-arms-one-ramen-pot-918097a0)
 [![reward](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/fengtianliya/makefun-ramen-20261226/reward.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-eight-arms-one-ramen-pot-918097a0)
 
-An octopus tastes the broth while one of eight busy arms serves a bowl on a very surprised customer. This original AI-assisted illustration ships as indexed artwork. The offline Python program checks and repacks it into a 1024 × 1024 PNG under one MiB. It uses only the Python 3 standard library and defaults to `/output`.
+Seven arms keep the dinner rush moving. The eighth catches a runaway ramen egg under the counter. This original AI-assisted illustration ships as indexed artwork. The offline Python program checks and repacks it into a 1024 × 1024 PNG under one MiB. It uses only the Python 3 standard library and defaults to `/output`.
 
 ## Run it
 

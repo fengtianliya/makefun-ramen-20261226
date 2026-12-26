@@ -1,5 +1,6 @@
-"""Repack the chef illustration as an offline 1024 px indexed PNG."""
+"""The Eighth Arm: repack the approved illustration as a 1024 px indexed PNG."""
 import os
+from hashlib import sha256
 from pathlib import Path
 from struct import pack, unpack_from
 from zlib import compress, crc32, decompressobj
@@ -7,6 +8,7 @@ from zlib import compress, crc32, decompressobj
 SIGNATURE = b"\x89PNG\r\n\x1a\n"
 SIDE = 1024
 LIMIT = 1 << 20
+ART_HASH = "7ae1d1afefb31bc6ffaaed0bacafb321d8cf7f18f309ba222c87e99e4d812833"
 
 
 def chunk(kind, body):
@@ -68,4 +70,11 @@ if __name__ == "__main__":
     artwork = Path(__file__).with_name("art.png")
     out = Path(os.getenv("MAKEFUN_OUTPUT_DIR") or "/output")
     out.mkdir(exist_ok=True, parents=True)
-    (out / "entry.png").write_bytes(render(artwork.read_bytes()))
+    source = artwork.read_bytes()
+    if sha256(source).hexdigest() != ART_HASH:
+        raise ValueError("Unexpected revision of the illustration")
+    image = render(source)
+    # Publish only a complete file, including on repeat runs.
+    temporary = out / ".entry.tmp"
+    temporary.write_bytes(image)
+    temporary.replace(out / "entry.png")
