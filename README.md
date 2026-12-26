@@ -9,3 +9,7 @@ MAKEFUN_OUTPUT_DIR=out python3 -P -s main.py
 ```
 
 Output is one `entry.png`, by default in `/output`.
+
+[![make.fun](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+[![rank](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/fengtianliya/makefun-ramen-20261226/rank.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/fengtianliya/makefun-ramen-20261226/reward.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
